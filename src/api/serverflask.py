@@ -5,7 +5,7 @@ import os
 app = Flask(__name__)
 
 # Carrega os dados uma vez quando a aplicação iniciar
-caminho_csv = os.environ.get('CAMINHO_CSV', 'Data/Australian Vehicle Prices.csv')
+caminho_csv = os.environ.get('CAMINHO_CSV', 'data/raw/Australian Vehicle Prices.csv')
 try:
     tabela = pd.read_csv(caminho_csv)
 except Exception as e:
