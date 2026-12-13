@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tabela de Dados</title>
+</head>
+<body>
+    <h1>Tabela de Dados</h1>
+    <table border="1">
+        <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Cidade</th>
+        </tr>
+        {% for item in data %}
+            <tr>
+                <td>{{ item.Nome }}</td>
+                <td>{{ item.Idade }}</td>
+                <td>{{ item.Cidade }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
